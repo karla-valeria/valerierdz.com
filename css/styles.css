@@ -1050,6 +1050,10 @@ padding: 20px;
   transition: transform 0.3s ease;
 }
 
+.portfolio-webdesign {
+  background-image: url("../assets/images/portfolio/web_design_cover.png");
+}
+
 .portfolio-brand {
   background-image: url("../assets/images/portfolio/brand_identity_cover.png");
 }
@@ -1335,6 +1339,18 @@ padding: 20px;
 
 .aurora-creative-studios-brochure {
   background-image: url("../assets/images/portfolio/aurora_creative_cover.png");
+}
+
+.green-ghost-website {
+  background-image: url("../assets/images/portfolio/web_design_cover.png");
+}
+
+.smileys-website {
+  background-image: url("../assets/images/portfolio/smileys_website_cover.png");
+}
+
+.gdp-brochure {
+  background-image: url("../assets/images/portfolio/gdp_brochure_cover.png");
 }
 
 /* Dark overlay */
